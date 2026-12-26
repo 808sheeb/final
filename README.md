@@ -6,7 +6,7 @@ to before things were
 remembering where, last  
 paths forward will illuminate  
 shining from the infernos
-should you find the next commit  
-that takes you closer to **promiseland**  
+learning from the **fiery depths**
+we all can rise
 
 (look through all commits to find the next clue, there's a hint in line 9)
